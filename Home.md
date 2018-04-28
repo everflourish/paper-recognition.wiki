@@ -1,2 +1,12 @@
 1.[导出考试题型坐标数据包](https://github.com/everflourish/paper-recognition/wiki/%E5%AF%BC%E5%87%BA%E8%80%83%E8%AF%95%E9%A2%98%E5%9E%8B%E5%9D%90%E6%A0%87%E6%95%B0%E6%8D%AE%E5%8C%85)
 <br/>
+2.[启动识别服务](https://github.com/everflourish/paper-recognition/wiki/%E5%90%AF%E5%8A%A8%E8%AF%86%E5%88%AB%E6%9C%8D%E5%8A%A1)
+<br/>
+3.[停止识别服务](https://github.com/everflourish/paper-recognition/wiki/%E5%81%9C%E6%AD%A2%E8%AF%86%E5%88%AB%E4%BB%BB%E5%8A%A1)
+<br/>
+4.[查询当前识别任务](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E5%BD%93%E5%89%8D%E8%AF%86%E5%88%AB%E4%BB%BB%E5%8A%A1)
+<br/>
+5.[查询识别结果](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%86%E5%88%AB%E7%BB%93%E6%9E%9C)
+<br/>
+5.[查询题型](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E9%A2%98%E5%9E%8B)
+<br/>
