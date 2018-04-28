@@ -8,5 +8,5 @@
 <br/>
 5.[查询识别结果](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%86%E5%88%AB%E7%BB%93%E6%9E%9C)
 <br/>
-5.[查询题型](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E9%A2%98%E5%9E%8B)
+6.[查询题型](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E9%A2%98%E5%9E%8B)
 <br/>
