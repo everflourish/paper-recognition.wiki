@@ -10,3 +10,5 @@
 <br/>
 6.[查询题型](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E9%A2%98%E5%9E%8B)
 <br/>
+7.[查询识别图片的总数](https://github.com/everflourish/paper-recognition/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%86%E5%88%AB%E5%9B%BE%E7%89%87%E7%9A%84%E6%80%BB%E6%95%B0)
+<br/>
